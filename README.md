@@ -97,6 +97,9 @@ https://github.com/weimingtom/KuukoBack/blob/master/SciMark.txt
 High score is better  
 
 ## Other workspaces  
+* https://github.com/mjanicek/rembulan  
+Java  
+rembulan_v1.7z  
 * https://github.com/weimingtom/bluamod  
 (TODO) C# dll  
 * https://github.com/weimingtom/konomi  
