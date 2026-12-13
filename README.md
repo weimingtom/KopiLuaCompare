@@ -96,7 +96,9 @@ Lua 1.1 csharp port (done)
 https://github.com/weimingtom/KuukoBack/blob/master/SciMark.txt  
 High score is better  
 
-## Other workspaces  
+## Other workspaces
+* https://github.com/weimingtom/kaede  
+(TODO) Rust port    
 * https://github.com/mjanicek/rembulan  
 Java  
 rembulan_v1.7z  
