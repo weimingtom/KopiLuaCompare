@@ -67,6 +67,9 @@ Comparation of kopilua and lua, and porting kopilua to lua 5.2.x and 5.3.x
 * https://github.com/cogwheel/lua-wow  
 
 ## Related Projects  
+* https://github.com/weimingtom/kaori  
+(TODO) Kurumi TypeScript port  
+
 * https://github.com/weimingtom/Kuuko  
 https://github.com/weimingtom/Kuuko/blob/master/lua_hack.md  
 CSharp/Java port (done)    
